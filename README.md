@@ -1,3 +1,6 @@
+# CypherVault — ASEP Project
+ Developed & Maintained by *Rushikesh Ambhore*
+
 # 🛡️ CypherVault - Zero-Knowledge Secure Password Manager
 
 <div align="center">
